@@ -1,0 +1,2 @@
+# HP OMEN cooler LCD pump (USB 03f0:7397 "LCD-PUMP"): let users in group plugdev write the HID interface.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="03f0", ATTRS{idProduct}=="7397", MODE="0660", GROUP="plugdev", TAG+="uaccess"

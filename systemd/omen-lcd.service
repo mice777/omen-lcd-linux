@@ -1,0 +1,15 @@
+# systemd *user* unit. Assumes the repo lives in ~/omen-lcd - change the path below if it does not.
+# Enable with:  systemctl --user enable --now ~/omen-lcd/systemd/omen-lcd.service
+[Unit]
+Description=HP OMEN cooler LCD dashboard
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/omen-lcd/dashboard.py
+Restart=always
+RestartSec=5
+Nice=10
+
+[Install]
+WantedBy=default.target
