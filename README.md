@@ -14,7 +14,7 @@ progress ring, your own art — without OMEN Gaming Hub and without Windows.
   <br><sub>The real thing: OMEN 45L on Ubuntu, default dashboard (time, CPU/GPU temperature and load, RAM/VRAM, GPU watts).</sub>
 </p>
 
-> Video: *(YouTube link)*
+> ▶ **Video (1:37):** [HP OMEN cooler LCD on Ubuntu — no Windows, no OMEN Gaming Hub](https://www.youtube.com/watch?v=QfQHZCWfzP8)
 
 ## The problem
 
