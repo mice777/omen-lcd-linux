@@ -9,6 +9,11 @@ progress ring, your own art — without OMEN Gaming Hub and without Windows.
   <img src="docs/gallery/04-render-progress.png" width="200">
 </p>
 
+<p align="center">
+  <img src="docs/real-omen-45l.jpg" width="640" alt="The default dashboard running on a real OMEN 45L under Ubuntu">
+  <br><sub>The real thing: OMEN 45L on Ubuntu, default dashboard (time, CPU/GPU temperature and load, RAM/VRAM, GPU watts).</sub>
+</p>
+
 > Video: *(YouTube link)*
 
 ## The problem
